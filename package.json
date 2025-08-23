@@ -1,0 +1,23 @@
+{
+  "name": "odin-nodesite",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivanRsalcedo/odin-nodesite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ivanRsalcedo/odin-nodesite/issues"
+  },
+  "homepage": "https://github.com/ivanRsalcedo/odin-nodesite#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
